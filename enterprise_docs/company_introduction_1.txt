@@ -1,0 +1,40 @@
+Taiwan Housing Helper
+
+Company Introduction
+
+Taiwan Housing Helper is an English-language rental assistance system designed to help foreigners find housing in Taiwan.
+
+Many rental listings in Taiwan are written in Chinese and are difficult for international users to understand. Taiwan Housing Helper solves this problem by providing structured, simplified housing information in English.
+
+The system helps users:
+
+* Understand rental prices in different areas of Taiwan
+* Learn basic rental terminology
+* Explore housing options by budget
+* Discover useful rental resources
+* Find guidance on where and how to search for apartments
+
+Target Users:
+
+* International students
+* Foreign workers
+* Expats
+* Digital nomads
+* Short-term visitors
+
+Service Areas:
+
+* Taipei City
+* New Taipei City
+* Surrounding MRT-connected districts
+
+Core Features:
+
+* Area-based rental recommendations
+* Budget-based housing guidance
+* Rental terminology explanations
+* Housing resource directory (websites, universities, agencies)
+* Beginner-friendly rental guidance
+
+Mission:
+To make renting housing in Taiwan easier, safer, and more accessible for non-Chinese speakers.
